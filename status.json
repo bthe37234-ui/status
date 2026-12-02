@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795823251555,
+  "updatedAt": 1796175135030,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
@@ -91,7 +91,7 @@
     },
     "vox_seas": {
       "label": "Vox Seas",
-      "status": "working",
+      "status": "issue",
       "placeId": "104067066727140",
       "gameUrl": "https://www.roblox.com/games/104067066727140/",
       "scriptUpdatedAt": 1795481724819,
