@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796275562622,
+  "updatedAt": 1796344954592,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
@@ -103,6 +103,14 @@
       "placeId": "96665881849072",
       "gameUrl": "https://www.roblox.com/games/96665881849072/",
       "scriptUpdatedAt": 1795210435314,
+      "type": "free"
+    },
+    "snipe_for_animals": {
+      "label": "Snipe For Animals",
+      "status": "working",
+      "placeId": "134649509355224",
+      "gameUrl": "https://www.roblox.com/games/134649509355224/",
+      "scriptUpdatedAt": null,
       "type": "free"
     }
   }
