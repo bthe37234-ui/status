@@ -1,12 +1,12 @@
 {
-  "updatedAt": 1796512902506,
+  "updatedAt": 1796514486492,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
-      "status": "issue",
+      "status": "working",
       "placeId": "114234929420007",
       "gameUrl": "https://www.roblox.com/games/114234929420007/",
-      "scriptUpdatedAt": 1795124613589,
+      "scriptUpdatedAt": 1796514486165,
       "type": "free"
     },
     "arcade_basketball": {
