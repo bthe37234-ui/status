@@ -1,9 +1,9 @@
 {
-  "updatedAt": 1796512350526,
+  "updatedAt": 1796512902506,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
-      "status": "working",
+      "status": "issue",
       "placeId": "114234929420007",
       "gameUrl": "https://www.roblox.com/games/114234929420007/",
       "scriptUpdatedAt": 1795124613589,
