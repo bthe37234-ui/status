@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796611018900,
+  "updatedAt": 1796737143742,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
@@ -30,7 +30,7 @@
       "status": "working",
       "placeId": "2753915549",
       "gameUrl": "https://www.roblox.com/games/2753915549/",
-      "scriptUpdatedAt": 1796512350201,
+      "scriptUpdatedAt": 1796737143378,
       "type": "free"
     },
     "jump_for_animals": {
