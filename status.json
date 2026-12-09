@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796767273690,
+  "updatedAt": 1796775198967,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
@@ -111,6 +111,14 @@
       "placeId": "134649509355224",
       "gameUrl": "https://www.roblox.com/games/134649509355224/",
       "scriptUpdatedAt": 1796345263344,
+      "type": "free"
+    },
+    "fearless_contract": {
+      "label": "Fearless Contract",
+      "status": "working",
+      "placeId": "126053292546368",
+      "gameUrl": "https://www.roblox.com/games/126053292546368/",
+      "scriptUpdatedAt": null,
       "type": "free"
     }
   }
