@@ -1,12 +1,12 @@
 {
-  "updatedAt": 1796849687168,
+  "updatedAt": 1797139481515,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
       "status": "working",
       "placeId": "114234929420007",
       "gameUrl": "https://www.roblox.com/games/114234929420007/",
-      "scriptUpdatedAt": 1796849686327,
+      "scriptUpdatedAt": 1797138550430,
       "type": "free"
     },
     "arcade_basketball": {
@@ -30,7 +30,7 @@
       "status": "working",
       "placeId": "2753915549",
       "gameUrl": "https://www.roblox.com/games/2753915549/",
-      "scriptUpdatedAt": 1796848979893,
+      "scriptUpdatedAt": 1797138359366,
       "type": "free"
     },
     "jump_for_animals": {
@@ -78,14 +78,6 @@
       "status": "working",
       "placeId": null,
       "gameUrl": null,
-      "scriptUpdatedAt": null,
-      "type": "free"
-    },
-    "practical_basketball": {
-      "label": "Practical Basketball",
-      "status": "working",
-      "placeId": "80681221431821",
-      "gameUrl": "https://www.roblox.com/games/80681221431821/",
       "scriptUpdatedAt": null,
       "type": "free"
     },
