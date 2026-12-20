@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797735584075,
+  "updatedAt": 1797752024725,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
@@ -111,6 +111,14 @@
       "placeId": "126053292546368",
       "gameUrl": "https://www.roblox.com/games/126053292546368/",
       "scriptUpdatedAt": 1796775375050,
+      "type": "free"
+    },
+    "shinobi_origins": {
+      "label": "Shinobi Origins",
+      "status": "working",
+      "placeId": "134359460940511",
+      "gameUrl": "https://www.roblox.com/games/134359460940511/",
+      "scriptUpdatedAt": null,
       "type": "free"
     }
   }
