@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797753455030,
+  "updatedAt": 1797966029189,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
@@ -118,7 +118,7 @@
       "status": "working",
       "placeId": "134359460940511",
       "gameUrl": "https://www.roblox.com/games/134359460940511/",
-      "scriptUpdatedAt": 1797752063422,
+      "scriptUpdatedAt": 1797966028252,
       "type": "free"
     }
   }
