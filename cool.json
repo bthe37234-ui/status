@@ -11,7 +11,31 @@
           "id": "1798192464518-jhgoxj"
         }
       ]
+    },
+    "vox_seas": {
+      "label": "Vox Seas",
+      "latest": "v1",
+      "updates": [
+        {
+          "version": "v1",
+          "text": "[CHRISTMAS EVENT]\n+ added auto claim daily present in shop ➔ christmas event ( waits safely above mobs until your combat tag drops + standby timer before entering frostwood lodge so combat never blocks it, then claims an unopened present & goes right back to farming )\n+ added christmas to the priority list so daily presents & santa shopping fit cleanly into your afk loop\n+ added winter wares watchlist & auto buy for santa claus at harbor island hotel ( buys frostcane blade, hats, charms, slots, or stat refunds automatically when you have enough candy canes )\n+ added quick fly buttons & island teleports for snowglobe island and santa claus ( harbor island hotel )\n\n[COMBAT & BOSSES]\n+ fixed height above mob hitbox making hits miss on winter marshal & other giant humanoid bosses ( now stays right in melee reach on winter marshal while keeping sea beasts above water & in full hitbox range )\n+ wired winter marshal directly to snowglobe island in boss farm so boss farming routes straight to him\n\n[AUTO FARM & KEYS]\n+ fixed selected enemy & level target dropdowns only showing nearby mobs ( boars & all other island enemies now show up right away + added a refresh enemies button )\n+ added repeat delay slider ( 0 to 120s ) & wait full hp between runs toggle in keys so you can pause and heal after each boss room run before starting the next one",
+          "postedAt": 1798192495648,
+          "id": "1798192495648-ff0ibo"
+        }
+      ]
+    },
+    "blox_strike": {
+      "label": "Blox Strike",
+      "latest": "v1",
+      "updates": [
+        {
+          "version": "v1",
+          "text": "+ fixed anti flash not working in bloxstrike ( blocks the white flash, frozen screenshot overlay, bright screen tint, and ear ringing instantly )",
+          "postedAt": 1798192522851,
+          "id": "1798192522851-6zef1o"
+        }
+      ]
     }
   },
-  "updatedAt": 1798192464788
+  "updatedAt": 1798192541572
 }
