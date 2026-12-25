@@ -1,1 +1,17 @@
-
+{
+  "games": {
+    "blox_fruits": {
+      "label": "Blox Fruits",
+      "latest": "v1",
+      "updates": [
+        {
+          "version": "v1",
+          "text": "[CHRISTMAS EVENT]\n+ added a christmas tab for update 31 with an activity dropdown & master auto christmas event toggle so you can run everything together without conflicts\n+ added christmas priority order dropdown & gift boxes before chimney slider ( default 5 ) so you can pick the exact order & automatically run a chimney every 5 gift boxes\n+ added auto gift boxes ( breaks christmas gift boxes & kills present thieves and evil elves )\n+ added auto chimneys with fast dialogue clicking, cooldown chimney skipping, rich man vase & snow globe cannon support, and automatic room mob fighting\n+ added auto hourly giant present ( moves to the present pad 2 minutes before the drop, grabs your glowing present, and auto equips & opens it )\n+ added separate auto krampus boss, auto summon krampus, auto farm krampus req, and santa restock toggles + manual restock & status buttons\n\n[FIXES]\n+ fixed fast attack not working with fruit m1s ( kitsune, dragon, and other fruit m1s )\n+ fixed auto collect azure ember at kitsune shrine\n+ fixed script loading crashes on low unc executors\n- removed duplicate weapon select dropdown in the main tab",
+          "postedAt": 1798192464518,
+          "id": "1798192464518-jhgoxj"
+        }
+      ]
+    }
+  },
+  "updatedAt": 1798192464788
+}
