@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798191047215,
+  "updatedAt": 1798192495651,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
@@ -30,7 +30,7 @@
       "status": "working",
       "placeId": "2753915549",
       "gameUrl": "https://www.roblox.com/games/2753915549/",
-      "scriptUpdatedAt": 1797138359366,
+      "scriptUpdatedAt": 1798192463897,
       "type": "free"
     },
     "jump_for_animals": {
@@ -86,7 +86,7 @@
       "status": "working",
       "placeId": "104067066727140",
       "gameUrl": "https://www.roblox.com/games/104067066727140/",
-      "scriptUpdatedAt": 1797735583077,
+      "scriptUpdatedAt": 1798192494290,
       "type": "free"
     },
     "anime_paradise": {
