@@ -35,7 +35,19 @@
           "id": "1798192522851-6zef1o"
         }
       ]
+    },
+    "shinobi_origins": {
+      "label": "Shinobi Origins",
+      "latest": "v1",
+      "updates": [
+        {
+          "version": "v1",
+          "text": "[CHRISTMAS UPDATE]\n+ added christmas tab with santa, ice king, and raza farm + auto take santa & ice king quests\n+ added live candy cane counter & boss spawn timers from anywhere on the map\n+ added auto open presents with rarity filter & open all button\n+ added elf shop auto buy for jingle & pepper ( boosts, tokens, outfits, hats, and weapons )\n+ added ice scythe 6 seal tracker & auto break ready seals at the blacksmith\n+ added glacier kuromu & snow shikaku raids + snow beast skins & santa hat\n\n[FARMING & FIXES]\n+ fixed auto charge chakra not charging during auto farm ( works in air & on ground now )\n+ fixed getting stuck underground or rubberbanding in sand village cliffs while traveling\n+ updated auto level for level 275, level bands, alive boss checks, and new patrol, letter, kunai, and kitten quests\n+ added underground fight position ( hides under bosses ) & live boss timers in auto boss\n+ added fast combo, auto retreat on low hp, and keep bloodline or beast mode on in farm settings\n+ added christmas bosses & drops to auto item farm & equip weapon dropdown\n\n[PROGRESSION & SHOP]\n+ updated auto spend stats for the 225 stat cap\n+ fixed kuzanagi crafting, shark sword & blood scythe equip, blacksmith +7/+8 upgrades, and ramen 350 ryo price\n+ added bloodline & element sniper ( snow, ice v2, akumas ), only spin with 2x luck, and 9 new codes",
+          "postedAt": 1798192562081,
+          "id": "1798192562081-rb9366"
+        }
+      ]
     }
   },
-  "updatedAt": 1798192541572
+  "updatedAt": 1798192601612
 }
