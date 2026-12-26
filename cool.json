@@ -26,7 +26,7 @@
     },
     "blox_strike": {
       "label": "Blox Strike",
-      "latest": "v2",
+      "latest": "v3",
       "updates": [
         {
           "version": "v1",
@@ -39,6 +39,12 @@
           "text": "[UI & STATUS CARD]\n+ switched to the new ui\n+ added a live status card that shows your locked enemy moving in real time + shows your health & armor, equipped weapon, alive enemies, bomb status, session k/d, and spectators\n+ added status card customization in settings ( toggle individual cards, lock only mode, and 3d camera angle or spin ) + hides targets automatically in the lobby or while spectating\n+ old configs & saved autoload configs automatically transfer over to the new folder\n\n[COMBAT & VISUALS]\n+ aimbot, triggerbot, and silent aim now pause automatically while you are dead or spectating so your camera stops snapping or shooting\n\n[SKINS]\n+ added talon knife & navaja knife with all their skins to the 3d skin catalog and randomizer\n+ fixed custom knives ( including skeleton knife ) sometimes getting stuck with bugged arms & no animations when equipped\n\nreport any bugs with the ui i'll fix them. also for the mobile users i think flow auth was down",
           "postedAt": 1798277475899,
           "id": "1798277475899-cvtl68"
+        },
+        {
+          "version": "v3",
+          "text": "+ fixed randomize all skins giving invalid glove & knife skins ( stopped driver gloves from resetting to default )\n+ fixed equipped glove, knife, and gun pictures not showing properly in the skin changer\n+ fixed custom knives not equipping in the skin changer",
+          "postedAt": 1798325290908,
+          "id": "1798325290908-e3r7ec"
         }
       ]
     },
@@ -79,5 +85,5 @@
       ]
     }
   },
-  "updatedAt": 1798325266549
+  "updatedAt": 1798325291195
 }
