@@ -65,7 +65,19 @@
           "id": "1798260744507-xkf6qb"
         }
       ]
+    },
+    "misc": {
+      "label": "Misc",
+      "latest": "v1",
+      "updates": [
+        {
+          "version": "v1",
+          "text": "+ stopped hover tooltips from getting stuck over buttons after tapping on mobile\n+ keybinds list & status card now stay hidden by default on phones so they dont cover your touch controls ( you can still turn them on anytime in quick toggles )\n+ fixed hidden popup overlays from accidentally blocking touch inputs on mobile",
+          "postedAt": 1798325266310,
+          "id": "1798325266310-rug59s"
+        }
+      ]
     }
   },
-  "updatedAt": 1798277476149
+  "updatedAt": 1798325266549
 }
