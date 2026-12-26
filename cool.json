@@ -26,13 +26,19 @@
     },
     "blox_strike": {
       "label": "Blox Strike",
-      "latest": "v1",
+      "latest": "v2",
       "updates": [
         {
           "version": "v1",
           "text": "+ fixed anti flash not working in bloxstrike ( blocks the white flash, frozen screenshot overlay, bright screen tint, and ear ringing instantly )",
           "postedAt": 1798192522851,
           "id": "1798192522851-6zef1o"
+        },
+        {
+          "version": "v2",
+          "text": "[UI & STATUS CARD]\n+ switched to the new ui\n+ added a live status card that shows your locked enemy moving in real time + shows your health & armor, equipped weapon, alive enemies, bomb status, session k/d, and spectators\n+ added status card customization in settings ( toggle individual cards, lock only mode, and 3d camera angle or spin ) + hides targets automatically in the lobby or while spectating\n+ old configs & saved autoload configs automatically transfer over to the new folder\n\n[COMBAT & VISUALS]\n+ aimbot, triggerbot, and silent aim now pause automatically while you are dead or spectating so your camera stops snapping or shooting\n\n[SKINS]\n+ added talon knife & navaja knife with all their skins to the 3d skin catalog and randomizer\n+ fixed custom knives ( including skeleton knife ) sometimes getting stuck with bugged arms & no animations when equipped\n\nreport any bugs with the ui i'll fix them. also for the mobile users i think flow auth was down",
+          "postedAt": 1798277475899,
+          "id": "1798277475899-cvtl68"
         }
       ]
     },
@@ -61,5 +67,5 @@
       ]
     }
   },
-  "updatedAt": 1798260744801
+  "updatedAt": 1798277476149
 }
