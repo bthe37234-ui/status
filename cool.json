@@ -38,7 +38,7 @@
     },
     "shinobi_origins": {
       "label": "Shinobi Origins",
-      "latest": "v2",
+      "latest": "v3",
       "updates": [
         {
           "version": "v1",
@@ -51,9 +51,15 @@
           "text": "[TRAVEL & FARMING]\n+ fixed underground travel path mode getting stuck & flicking your camera when going to running quest npcs ( now tracks moving npcs & mobs live and surfaces cleanly above ground instead of staying stuck or sinking deeper )\n+ quest pickup now goes to the closest quest giver when multiple npcs have the same mission\n+ fixed auto farm trying to hit yellow guarded mobs first so it takes down the leader before the rest\n\n[VISUALS & ESP]\n+ added an esp ui style option in visuals ➔ esp ( switch between the new shinobi origins ui or legacy )\n+ mob esp now marks yellow guarded mobs so you can tell which ones are protected",
           "postedAt": 1798242945854,
           "id": "1798242945854-tafiqk"
+        },
+        {
+          "version": "v3",
+          "text": "[UI REVAMP]\n+ switched shinobi origins over to the new freedom ui\n+ added an update logs tab right under home so you can check recent updates in game\n+ added theme presets & watermark mode options in settings\n+ hud toggles ( watermark, keybinds, status card ) now save separately across rejoins without getting overwritten by game configs\n\n[STATUS CARD]\n+ added a live draggable status card with a 3d portrait & live health bar for your current target\n+ added live health, chakra & xp bars with your ninja rank + your equipped jutsus showing real cooldown timers\n+ added live next bosses timers & a this run tracker ( time, levels gained & ryo earned )",
+          "postedAt": 1798260744507,
+          "id": "1798260744507-xkf6qb"
         }
       ]
     }
   },
-  "updatedAt": 1798243003380
+  "updatedAt": 1798260744801
 }
