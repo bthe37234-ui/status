@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798332646752,
+  "updatedAt": 1798351846904,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
@@ -86,7 +86,7 @@
       "status": "working",
       "placeId": "104067066727140",
       "gameUrl": "https://www.roblox.com/games/104067066727140/",
-      "scriptUpdatedAt": 1798192494290,
+      "scriptUpdatedAt": 1798351630599,
       "type": "free"
     },
     "anime_paradise": {
