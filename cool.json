@@ -68,7 +68,7 @@
     },
     "shinobi_origins": {
       "label": "Shinobi Origins",
-      "latest": "v4",
+      "latest": "v5",
       "updates": [
         {
           "version": "v1",
@@ -93,6 +93,12 @@
           "text": "+ fixed auto boss stopping for good when a boss despawns or unloads mid fight\n+ fixed auto boss getting stuck at empty boss markers in sand village ( waits a second for the boss to load in & skips empty spots to move on to the next live boss )\n+ fixed auto boss flying to old spots when bosses move or dash around + now follows your selected boss rotation order & automatically targets all live bosses if none are selected",
           "postedAt": 1798352623908,
           "id": "1798352623908-5nprp4"
+        },
+        {
+          "version": "v5",
+          "text": "[FARM & BOSSES]\n+ added auto farm seal trials in christmas ➔ ice scythe awakening ( equips ice scythe and farms all 6 trials including hits, finishers, kills, air slams, blocks, and bosses then breaks each seal at the blacksmith automatically )\n+ added auto village hop in farm ➔ auto boss ( travels between grass village & sand village automatically when all bosses in your current village are on cooldown )\n+ fixed getting stuck flying away and teleporting back when another player uses kamuy on ice king or other bosses\n\n[PROGRESSION]\n+ added auto equip best titles in progression ➔ titles & party xp ( fills all 3 passive title slots with your best xp titles while leveling and swaps to your best damage & hp titles during bosses and raids )\n+ added auto party xp boost with auto invite players & auto accept party invites for up to +20% bonus xp\n\n[COMBAT & SAFETY]\n+ added force pvp off & anti gank protection in combat ➔ pvp safe mode & anti gank ( lifts you into safe air or hops to a low player server if another player attacks you while farming )",
+          "postedAt": 1798355188190,
+          "id": "1798355188189-g7g41u"
         }
       ]
     },
@@ -109,5 +115,5 @@
       ]
     }
   },
-  "updatedAt": 1798352684902
+  "updatedAt": 1798355204957
 }
