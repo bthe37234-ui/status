@@ -68,7 +68,7 @@
     },
     "shinobi_origins": {
       "label": "Shinobi Origins",
-      "latest": "v3",
+      "latest": "v4",
       "updates": [
         {
           "version": "v1",
@@ -87,6 +87,12 @@
           "text": "[UI REVAMP]\n+ switched shinobi origins over to the new freedom ui\n+ added an update logs tab right under home so you can check recent updates in game\n+ added theme presets & watermark mode options in settings\n+ hud toggles ( watermark, keybinds, status card ) now save separately across rejoins without getting overwritten by game configs\n\n[STATUS CARD]\n+ added a live draggable status card with a 3d portrait & live health bar for your current target\n+ added live health, chakra & xp bars with your ninja rank + your equipped jutsus showing real cooldown timers\n+ added live next bosses timers & a this run tracker ( time, levels gained & ryo earned )",
           "postedAt": 1798260744507,
           "id": "1798260744507-xkf6qb"
+        },
+        {
+          "version": "v4",
+          "text": "+ fixed auto boss stopping for good when a boss despawns or unloads mid fight\n+ fixed auto boss getting stuck at empty boss markers in sand village ( waits a second for the boss to load in & skips empty spots to move on to the next live boss )\n+ fixed auto boss flying to old spots when bosses move or dash around + now follows your selected boss rotation order & automatically targets all live bosses if none are selected",
+          "postedAt": 1798352623908,
+          "id": "1798352623908-5nprp4"
         }
       ]
     },
@@ -103,5 +109,5 @@
       ]
     }
   },
-  "updatedAt": 1798352264905
+  "updatedAt": 1798352684902
 }
