@@ -2,7 +2,7 @@
   "games": {
     "blox_fruits": {
       "label": "Blox Fruits",
-      "latest": "v2",
+      "latest": "v3",
       "updates": [
         {
           "version": "v1",
@@ -15,6 +15,12 @@
           "text": "[UI]\n+ switched to the new ui\n+ updated the status card to only show the enemy or boss you are actually fighting & displays your real hotbar inventory\n+ gave every section its own matching icon\n+ keybinds & status card hud now start off on mobile\n\n[FARMING]\n+ added auto skull guitar in farming ➔ skull guitar ( checks & farms missing requirements like bones, ectoplasm, dark fragment, and fragments, solves the full moon puzzle, and buys skull guitar for you )\n\n[CHRISTMAS EVENT]\n+ added holiday gift action dropdown in christmas ➔ krampus & presents ( open & auto store any fruit you get, store the gift, or do nothing )\n+ fixed hourly giant present only going for your own glowing present & stopping once you pick it up\n+ fixed gift boxes not registering hits & added boxed snowman support alongside present thieves and evil elves\n+ added full support for the snow globe chimney room ( gets behind the ship cannon, shoots each red x on the snow globe, talks to the guy on the carpet, and exits )\n+ fixed the rich man chimney room ( hits the vase to pull the butler away then goes straight to the rich man ) & fixed zioles room getting stuck on the fruit display\n+ christmas status now shows live waiting timers when you have 0/8 chimney deliveries left",
           "postedAt": 1798332388761,
           "id": "1798332388761-nx0vsg"
+        },
+        {
+          "version": "v3",
+          "text": "+ added auto roll festive gacha ( 250 candy ) & roll festive gacha now button in christmas ➔ gacha, restock & summon ( goes to zioles when you have 250+ candy & your cooldown is ready, rolls the festive gacha, and auto stores any fruit you get without interrupting chimneys, krampus, or hourly presents )\n+ added auto roll festive gacha to the select christmas activities dropdown + live cooldown timer in the christmas status",
+          "postedAt": 1798352240006,
+          "id": "1798352240006-pk3qyn"
         }
       ]
     },
@@ -97,5 +103,5 @@
       ]
     }
   },
-  "updatedAt": 1798351631627
+  "updatedAt": 1798352264905
 }
