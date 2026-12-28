@@ -68,7 +68,7 @@
     },
     "shinobi_origins": {
       "label": "Shinobi Origins",
-      "latest": "v6",
+      "latest": "v7",
       "updates": [
         {
           "version": "v1",
@@ -105,6 +105,12 @@
           "text": "+ fixed auto spin stopping after the first spin & spin status staying stuck on idle ( also fixed snipe filters so picking a bloodline does not block element spins )\n+ added simultaneous element & bloodline spinning in progression ➔ spins, rewards & codes ( pick both in spin kind + set your bloodline slot )\n+ fast combo is now enabled by default when you load the script without a config",
           "postedAt": 1798359179842,
           "id": "1798359179842-z56vs2"
+        },
+        {
+          "version": "v7",
+          "text": "+ added boss priority interrupt in farm ➔ auto boss with 3 priority slots ( stops whatever you are farming the moment a priority boss spawns, kills it, and goes right back to your farm )\n+ fixed auto suzanu hunt standing in front of tony uch without starting the fight or activating susanoo ( now finishes the chakra focus training first, turns on your 2 tomoe & susanoo rib cage, and keeps it active in the arena )\n+ keep bloodline mode on now turns susanoo back on automatically if it gets turned off",
+          "postedAt": 1798454698193,
+          "id": "1798454698193-35vavf"
         }
       ]
     },
@@ -151,5 +157,5 @@
       ]
     }
   },
-  "updatedAt": 1798445012941
+  "updatedAt": 1798454698461
 }
