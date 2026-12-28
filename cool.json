@@ -56,7 +56,7 @@
     },
     "blox_strike": {
       "label": "Blox Strike",
-      "latest": "v3",
+      "latest": "v4",
       "updates": [
         {
           "version": "v1",
@@ -75,6 +75,12 @@
           "text": "+ fixed randomize all skins giving invalid glove & knife skins ( stopped driver gloves from resetting to default )\n+ fixed equipped glove, knife, and gun pictures not showing properly in the skin changer\n+ fixed custom knives not equipping in the skin changer",
           "postedAt": 1798325290908,
           "id": "1798325290908-e3r7ec"
+        },
+        {
+          "version": "v4",
+          "text": "+ fixed custom knives not equipping on scriptblox & other executors",
+          "postedAt": 1798497227873,
+          "id": "1798497227873-gp829p"
         }
       ]
     },
@@ -181,5 +187,5 @@
       ]
     }
   },
-  "updatedAt": 1798496397168
+  "updatedAt": 1798497237108
 }
