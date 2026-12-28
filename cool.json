@@ -110,7 +110,7 @@
     },
     "misc": {
       "label": "Misc",
-      "latest": "v2",
+      "latest": "v3",
       "updates": [
         {
           "version": "v1",
@@ -123,9 +123,15 @@
           "text": "+fixed search bug with new ui\n+ fixed blank pages on the new ui\n+ added an mobile button simular to the z button for mobile users on the new ui",
           "postedAt": 1798357264039,
           "id": "1798357264039-lvmgub"
+        },
+        {
+          "version": "v3",
+          "text": "+ added built in anti afk to the loader so you stop getting kicked every 20 minutes while afk farming ( works on mobile & pc across all supported games )\n+ fixed auto reconnect kicking private server players into public servers ( now taps the reconnect button properly on mobile & waits for it to rejoin your private server instead of forcing a public server hop )",
+          "postedAt": 1798416902003,
+          "id": "1798416902003-s0cnfn"
         }
       ]
     }
   },
-  "updatedAt": 1798359225054
+  "updatedAt": 1798416902568
 }
