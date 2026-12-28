@@ -110,7 +110,7 @@
     },
     "misc": {
       "label": "Misc",
-      "latest": "v3",
+      "latest": "v4",
       "updates": [
         {
           "version": "v1",
@@ -129,9 +129,15 @@
           "text": "+ added built in anti afk to the loader so you stop getting kicked every 20 minutes while afk farming ( works on mobile & pc across all supported games )\n+ fixed auto reconnect kicking private server players into public servers ( now taps the reconnect button properly on mobile & waits for it to rejoin your private server instead of forcing a public server hop )",
           "postedAt": 1798416902003,
           "id": "1798416902003-s0cnfn"
+        },
+        {
+          "version": "v4",
+          "text": "+fixed ac kicks from bloxstrike",
+          "postedAt": 1798418902046,
+          "id": "1798418902046-soa4ua"
         }
       ]
     }
   },
-  "updatedAt": 1798416902568
+  "updatedAt": 1798418902518
 }
