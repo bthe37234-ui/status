@@ -26,7 +26,7 @@
     },
     "vox_seas": {
       "label": "Vox Seas",
-      "latest": "v2",
+      "latest": "v3",
       "updates": [
         {
           "version": "v1",
@@ -39,6 +39,12 @@
           "text": "[PVP]\n+ fixed ignore team & party still aiming skills and guns at your party members or arena teammates in both normal game & ranked matches ( works across skill aim, gun aim, ai aim, and camera lock now )\n\n[UI]\n+ switched to the new ui\n+ added a live status card showing your current target, health, energy, xp, equipped hotbar slots with highlight on your active tool, world & event timers, and session stats",
           "postedAt": 1798351631335,
           "id": "1798351631335-0zkj4x"
+        },
+        {
+          "version": "v3",
+          "text": "+ fixed auto delete & all multi select dropdowns not working after the new ui update ( also deletes from the back so nothing gets skipped & ignores locked items )\n+ fixed getting kicked after 18 minutes while afk farming ( stops the games built in idle kick & resets the idle timer every 2 minutes on mobile & pc )\n+ improved mobile anti afk in the loader so it properly resets your idle timer on delta & other mobile executors\n+ fixed vox seas auto reconnect forcing private server players into public servers ( now taps the reconnect button & waits cleanly instead )",
+          "postedAt": 1798455648754,
+          "id": "1798455648754-x3kmuk"
         }
       ]
     },
@@ -157,5 +163,5 @@
       ]
     }
   },
-  "updatedAt": 1798454698461
+  "updatedAt": 1798455649113
 }
