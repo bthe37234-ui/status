@@ -137,7 +137,19 @@
           "id": "1798418902046-soa4ua"
         }
       ]
+    },
+    "grimwilds": {
+      "label": "Grimwilds",
+      "latest": "v1",
+      "updates": [
+        {
+          "version": "v1",
+          "text": "NEW GAME!\n\n[COMBAT]\n+ added auto battle that picks your strongest affordable skill off cooldown with target priority ( lowest hp, highest hp, winding up, first alive )\n+ added auto self buff & shield ( uses arcane barrier when hp drops & mana siphon when mana is low ) + auto overcharge for wizard\n+ added guard wind up attacks, guard below hp %, focus below mana %, skill blacklist, and automatic outwit qte timing\n\n[RUN & GATHERING]\n+ added smart path voting ( prefer fights, prefer safe, or fixed slot ), auto pick boon, auto pick relic, auto wicker bargain, auto skip cutscenes, and auto play again\n+ added auto gather farm with secret, forage, and vein toggles ( teleport or walk ), automatic flawless strike timing, and auto cave exit when done or when your lantern gets low\n+ added auto spend stat points, auto stash materials, and auto camp ready\n\n[LOBBY]\n+ added auto launch run ( play solo or continue expedition ) with class selector, battle speed, auto claim daily, quests, mastery, presents, and code redeemer\n+ added auto pond fishing ( casts, hooks, and reels automatically ), collect all hidden gifts, and pet grimmjaw\n\n[STATUS CARD & MISC]\n+ added live status card showing your target with real hp, your health, mana, class xp, equipped skill icons with live cooldowns, run stats, and live animated character preview in lobby\n+ added multi config manager with dropdowns & autoload, ultra fps boost, black screen, fps cap, and discord webhook on run end\n\nPLEASE REPORT ANY BUGS",
+          "postedAt": 1798445012665,
+          "id": "1798445012665-ki6lva"
+        }
+      ]
     }
   },
-  "updatedAt": 1798418902518
+  "updatedAt": 1798445012941
 }
