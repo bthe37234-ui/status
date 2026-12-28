@@ -26,7 +26,7 @@
     },
     "vox_seas": {
       "label": "Vox Seas",
-      "latest": "v3",
+      "latest": "v4",
       "updates": [
         {
           "version": "v1",
@@ -45,6 +45,12 @@
           "text": "+ fixed auto delete & all multi select dropdowns not working after the new ui update ( also deletes from the back so nothing gets skipped & ignores locked items )\n+ fixed getting kicked after 18 minutes while afk farming ( stops the games built in idle kick & resets the idle timer every 2 minutes on mobile & pc )\n+ improved mobile anti afk in the loader so it properly resets your idle timer on delta & other mobile executors\n+ fixed vox seas auto reconnect forcing private server players into public servers ( now taps the reconnect button & waits cleanly instead )",
           "postedAt": 1798455648754,
           "id": "1798455648754-x3kmuk"
+        },
+        {
+          "version": "v4",
+          "text": "+ fixed the loading screen getting stuck at 92% on mobile & pc ( now closes cleanly even if autoload configs take a moment or something hiccups during startup )",
+          "postedAt": 1798495193737,
+          "id": "1798495193737-ugvx2j"
         }
       ]
     },
@@ -163,5 +169,5 @@
       ]
     }
   },
-  "updatedAt": 1798455649113
+  "updatedAt": 1798495194079
 }
