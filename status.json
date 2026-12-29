@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798567100912,
+  "updatedAt": 1798567409272,
   "services": {
     "blox_strike": {
       "label": "Blox Strike",
@@ -118,7 +118,7 @@
       "status": "working",
       "placeId": "134359460940511",
       "gameUrl": "https://www.roblox.com/games/134359460940511/",
-      "scriptUpdatedAt": 1798495780105,
+      "scriptUpdatedAt": 1798567408203,
       "type": "free"
     },
     "grimwilds": {
