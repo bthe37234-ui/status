@@ -98,7 +98,7 @@
     },
     "shinobi_origins": {
       "label": "Shinobi Origins",
-      "latest": "v9",
+      "latest": "v10",
       "updates": [
         {
           "version": "v1",
@@ -153,6 +153,12 @@
           "text": "+ keep bloodline mode on now activates your full mangekyu & final susanoo mode whenever it is unlocked and ready\n+ keep beast form on now activates your highest unlocked beast form ( including final mode ) instead of only form 1",
           "postedAt": 1798567409269,
           "id": "1798567409269-mdpx1d"
+        },
+        {
+          "version": "v10",
+          "text": "+ added auto take boss quests in farm ➔ auto boss ( grabs each live boss mission automatically as you rotate through your selected bosses or priority bosses & drops old dead boss missions when moving on )\n+ fixed auto level getting stuck waiting at a dead boss mission ( now abandons boss quests on cooldown and switches to the next live boss or regular quest )\n+ fixed auto farm selected npc blocking auto boss when its boss is on cooldown",
+          "postedAt": 1798570909861,
+          "id": "1798570909861-8ygtn8"
         }
       ]
     },
@@ -211,5 +217,5 @@
       ]
     }
   },
-  "updatedAt": 1798570499255
+  "updatedAt": 1798570919123
 }
