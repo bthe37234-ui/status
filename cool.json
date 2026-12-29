@@ -86,7 +86,7 @@
     },
     "shinobi_origins": {
       "label": "Shinobi Origins",
-      "latest": "v8",
+      "latest": "v9",
       "updates": [
         {
           "version": "v1",
@@ -135,6 +135,12 @@
           "text": "+ added auto obito tp ( kamuy warp ) in farm ➔ auto boss ( if you have obito mangekyu active with kamuy ready, it warps to the closest map exit before flying to the boss )\n+ fixed boss priority interrupt getting stuck after interrupting an active trip",
           "postedAt": 1798495780945,
           "id": "1798495780945-n94bpt"
+        },
+        {
+          "version": "v9",
+          "text": "+ keep bloodline mode on now activates your full mangekyu & final susanoo mode whenever it is unlocked and ready\n+ keep beast form on now activates your highest unlocked beast form ( including final mode ) instead of only form 1",
+          "postedAt": 1798567409269,
+          "id": "1798567409269-mdpx1d"
         }
       ]
     },
@@ -193,5 +199,5 @@
       ]
     }
   },
-  "updatedAt": 1798567139122
+  "updatedAt": 1798567439138
 }
