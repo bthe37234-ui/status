@@ -194,7 +194,7 @@
     },
     "grimwilds": {
       "label": "Grimwilds",
-      "latest": "v3",
+      "latest": "v4",
       "updates": [
         {
           "version": "v1",
@@ -213,9 +213,15 @@
           "text": "+ added party with merc launch mode & a party + merc now button in lobby ➔ auto play & setup ( creates a private party, puts your mercenary in, and starts the run automatically )\n+ fixed walking gather getting stuck on rocks & walls ( now uses proper pathfinding with jumping & automatic unstuck )\n+ added split ratio stat allocation in camp & stash ( set custom ratios per stat like 2 strength and 1 constitution per level )",
           "postedAt": 1798567100910,
           "id": "1798567100910-3bcyrl"
+        },
+        {
+          "version": "v4",
+          "text": "[COMBAT & RUNS]\n+ added prefer stronghold to path priority mode in run & paths so it votes stronghold paths first\n+ added auto dodge undercoil spits in combat ➔ survival & qte ( sidesteps venom spits during the undercoil time trial )\n\n[CAMP & GEAR]\n+ added auto equip best gear in camp & stash ( automatically equips higher tier gear from your bag per slot )\n+ added auto craft in camp & stash ( crafts available gear recipes automatically at camp )\n+ added auto reforge equipped in camp & stash with an optional target prefix input ( stops once you hit a top prefix or your chosen prefix )",
+          "postedAt": 1798571750145,
+          "id": "1798571750145-3ex2oa"
         }
       ]
     }
   },
-  "updatedAt": 1798570919123
+  "updatedAt": 1798571759123
 }
