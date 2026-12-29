@@ -170,7 +170,7 @@
     },
     "grimwilds": {
       "label": "Grimwilds",
-      "latest": "v2",
+      "latest": "v3",
       "updates": [
         {
           "version": "v1",
@@ -183,9 +183,15 @@
           "text": "+ fixed auto launch run & play solo now not starting runs in the lobby ( updated battle speed options to 1.35, 1.5, and 1.75 & falls back to 1.35 automatically on new accounts )\n+ fixed lobby class defaulting to wizard instead of keeping your current class ( now defaults to keep current )\n+ fixed continue run not working & falls back to play solo if you dont have a saved run + added automatic retry if the server rate limits you",
           "postedAt": 1798496342959,
           "id": "1798496342959-w74f8q"
+        },
+        {
+          "version": "v3",
+          "text": "+ added party with merc launch mode & a party + merc now button in lobby ➔ auto play & setup ( creates a private party, puts your mercenary in, and starts the run automatically )\n+ fixed walking gather getting stuck on rocks & walls ( now uses proper pathfinding with jumping & automatic unstuck )\n+ added split ratio stat allocation in camp & stash ( set custom ratios per stat like 2 strength and 1 constitution per level )",
+          "postedAt": 1798567100910,
+          "id": "1798567100910-3bcyrl"
         }
       ]
     }
   },
-  "updatedAt": 1798497237108
+  "updatedAt": 1798567139122
 }
