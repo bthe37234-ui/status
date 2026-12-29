@@ -56,7 +56,7 @@
     },
     "blox_strike": {
       "label": "Blox Strike",
-      "latest": "v4",
+      "latest": "v5",
       "updates": [
         {
           "version": "v1",
@@ -81,6 +81,12 @@
           "text": "+ fixed custom knives not equipping on scriptblox & other executors",
           "postedAt": 1798497227873,
           "id": "1798497227873-gp829p"
+        },
+        {
+          "version": "v5",
+          "text": "+ fixed silent aim & rage not working properly after loading a config\n+ fixed aimbot, silent aim, rage, and triggerbot in zombie survival ( now targets live zombies only and ignores teammates )\n+ fixed auto revive not reviving downed teammates in zombie survival",
+          "postedAt": 1798569157883,
+          "id": "1798569157883-ofhf71"
         }
       ]
     },
@@ -199,5 +205,5 @@
       ]
     }
   },
-  "updatedAt": 1798567439138
+  "updatedAt": 1798569179119
 }
