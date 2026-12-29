@@ -26,7 +26,7 @@
     },
     "vox_seas": {
       "label": "Vox Seas",
-      "latest": "v4",
+      "latest": "v5",
       "updates": [
         {
           "version": "v1",
@@ -51,6 +51,12 @@
           "text": "+ fixed the loading screen getting stuck at 92% on mobile & pc ( now closes cleanly even if autoload configs take a moment or something hiccups during startup )",
           "postedAt": 1798495193737,
           "id": "1798495193737-ugvx2j"
+        },
+        {
+          "version": "v5",
+          "text": "+ fixed the script stopping halfway through loading on mobile & slower connections ( now waits for your inventory data to finish loading & isolates every tab so all tabs and farming loops always load properly )\n+ fixed the status card showing 10,000,000 hp on enemies instead of their real health",
+          "postedAt": 1798570490903,
+          "id": "1798570490903-5dx4ut"
         }
       ]
     },
@@ -205,5 +211,5 @@
       ]
     }
   },
-  "updatedAt": 1798569179119
+  "updatedAt": 1798570499255
 }
