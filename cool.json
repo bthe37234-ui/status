@@ -2,7 +2,7 @@
   "games": {
     "blox_fruits": {
       "label": "Blox Fruits",
-      "latest": "v3",
+      "latest": "v4",
       "updates": [
         {
           "version": "v1",
@@ -21,6 +21,12 @@
           "text": "+ added auto roll festive gacha ( 250 candy ) & roll festive gacha now button in christmas ➔ gacha, restock & summon ( goes to zioles when you have 250+ candy & your cooldown is ready, rolls the festive gacha, and auto stores any fruit you get without interrupting chimneys, krampus, or hourly presents )\n+ added auto roll festive gacha to the select christmas activities dropdown + live cooldown timer in the christmas status",
           "postedAt": 1798352240006,
           "id": "1798352240006-pk3qyn"
+        },
+        {
+          "version": "v4",
+          "text": "[CHRISTMAS]\n+ fixed auto gift boxes targeting sweet thiefs & other normal island mobs by mistake\n+ fixed auto gift boxes flying off to the next gift box before killing spawned npcs ( now waits briefly after breaking a box so it catches every present thief, evil elf, and boxed snowman & finishes them before moving on )\n\n[SEA EVENTS]\n+ fixed auto sea beast & events spawning a boat and doing nothing ( updated boat boarding & driving for blox fruits' new boat system on both pc & mobile )\n+ added long range rock & island avoidance steering + smart reverse recovery to auto sea beast & events ( turns early around sea rocks & islands and backs out further if blocked instead of crashing repeatedly )\n\n\n65% chance this is my last update for a while",
+          "postedAt": 1798622438141,
+          "id": "1798622438141-r7621o"
         }
       ]
     },
@@ -223,5 +229,5 @@
       ]
     }
   },
-  "updatedAt": 1798571759123
+  "updatedAt": 1798622459902
 }
