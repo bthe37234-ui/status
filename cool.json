@@ -200,7 +200,7 @@
     },
     "grimwilds": {
       "label": "Grimwilds",
-      "latest": "v4",
+      "latest": "v5",
       "updates": [
         {
           "version": "v1",
@@ -225,9 +225,15 @@
           "text": "[COMBAT & RUNS]\n+ added prefer stronghold to path priority mode in run & paths so it votes stronghold paths first\n+ added auto dodge undercoil spits in combat ➔ survival & qte ( sidesteps venom spits during the undercoil time trial )\n\n[CAMP & GEAR]\n+ added auto equip best gear in camp & stash ( automatically equips higher tier gear from your bag per slot )\n+ added auto craft in camp & stash ( crafts available gear recipes automatically at camp )\n+ added auto reforge equipped in camp & stash with an optional target prefix input ( stops once you hit a top prefix or your chosen prefix )",
           "postedAt": 1798571750145,
           "id": "1798571750145-3ex2oa"
+        },
+        {
+          "version": "v5",
+          "text": "[COMBAT]\n+ fixed priest & other healer classes only attacking instead of healing your mercenary or party\n+ added auto heal allies & mercs with a heal below hp % slider in combat ➔ survival & qte ( automatically heals the lowest health ally, mercenary, or yourself with your strongest available heal like mend, dawnbreak, or radiance )\n\n[RUNS & GATHERING]\n+ fixed auto relic not accepting or declining relics & replaced the toggle with an auto relic action dropdown ( off, take, decline )\n+ added auto return to lobby after run ends in run & paths ➔ auto run end action so your mercenaries can rejoin on the next run\n+ fixed auto gather getting stuck in mines on blocked carts, rope ladder hooks without a ladder, or burrows without bait ( skips blocked prompts & grabs the other nodes first )\n+ fixed auto vote getting stuck trying to vote option 3 on single choice events like the wounded elk",
+          "postedAt": 1798706235745,
+          "id": "1798706235745-juy031"
         }
       ]
     }
   },
-  "updatedAt": 1798622459902
+  "updatedAt": 1798706280739
 }
