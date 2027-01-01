@@ -200,7 +200,7 @@
     },
     "grimwilds": {
       "label": "Grimwilds",
-      "latest": "v6",
+      "latest": "v7",
       "updates": [
         {
           "version": "v1",
@@ -237,9 +237,15 @@
           "text": "+ added safe tween movement for auto gather ( default ) with a tween speed slider in run & paths ➔ gather so collecting items on boss maps doesn't kick you for teleporting\n+ fixed gather walk mode jumping off edges repeatedly & getting stuck on walls, pillars, or railings ( sidesteps around obstacles, reaches wall prompts cleanly, & skips unreachable nodes )\n+ fixed auto equip best gear leaving you with no gear equipped for bosses like oriel ( respects your class, fills both ring & earring slots, checks two handed weapons before off hand, & equips upgrades in camp before voting ready )",
           "postedAt": 1798711006518,
           "id": "1798711006518-gzl1w7"
+        },
+        {
+          "version": "v7",
+          "text": "[COMBAT]\n+ fixed auto battle saying no target & locking your manual skill bar after executing mid fight\n+ fixed auto battle getting stuck on bosses that add extra skills to your bar like oriel ( now reads your live skill bar & switches to focus automatically if guard is on cooldown )\n+ upgraded auto battle move picker so it accounts for multi hit, spin, aoe, cleave, stealth crit, execute & boss bonus damage instead of picking weak basic attacks over strong class skills\n+ added boss first target priority in combat ➔ auto battle ( now default, focuses bosses like ironsnout instead of killing summoned mites forever while still finishing low hp mobs first in normal fights )\n+ added auto use healing potions in combat ➔ survival & qte ( automatically drinks healing draught, honeycomb, witchroot draught, or elk horn below 45% hp )\n\n[RUNS & REWARDS]\n+ upgraded auto pick boon so it picks the highest rarity boon ( relic > legendary > rare > common ) & favors boons for your class instead of always picking the first slot",
+          "postedAt": 1798811835025,
+          "id": "1798811835025-lru5ri"
         }
       ]
     }
   },
-  "updatedAt": 1798711020805
+  "updatedAt": 1798811882156
 }
