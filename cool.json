@@ -275,7 +275,19 @@
           "id": "1798882101361-5qsx1w"
         }
       ]
+    },
+    "snipe_for_animals": {
+      "label": "Snipe For Animals",
+      "latest": "v1",
+      "updates": [
+        {
+          "version": "v1",
+          "text": "FULLY UNDETECTED NOW!\n[FIXES & FARM]\n+ fixed getting kicked when using auto snipe or auto tap afk boost\n+ fixed auto tap afk boost so it actually clicks the purple boost popups right as they appear\n+ fixed auto upgrade afk target not upgrading properly\n+ updated rarity filter with the new rarities ( eternal, ascended, infinite, scaled, event )\n+ added auto claim event rewards & auto crowd event vote in eggs & events\n+ added auto claim offline earnings toggle in eggs & events\n\n[TELEPORTS & MISC]\n+ added quick teleports for your base, shooting line, afk station, gun shop, goldmine rift & treasure chest\n+ added live goldmine & goblin gold stats in eggs & events\n+ added custom walkspeed toggle & slider in eggs & events\n- removed anti afk ( already in the loader ) \n\n[UI]\n+ switched to the new ui\n+ added optional status card showing your username, live hotbar inventory & session uptime ( off by default in home ➔ quick toggles )",
+          "postedAt": 1798888201302,
+          "id": "1798888201302-ykmxe7"
+        }
+      ]
     }
   },
-  "updatedAt": 1798884603239
+  "updatedAt": 1798888263413
 }
