@@ -104,7 +104,7 @@
     },
     "shinobi_origins": {
       "label": "Shinobi Origins",
-      "latest": "v11",
+      "latest": "v12",
       "updates": [
         {
           "version": "v1",
@@ -171,6 +171,12 @@
           "text": "+ fixed freezes with some executors ( specifically scriptblox executor)",
           "postedAt": 1798814087660,
           "id": "1798814087660-okenuy"
+        },
+        {
+          "version": "v12",
+          "text": "+ fixed some auto tutorial bug where it wouldn't do the tutorial for you",
+          "postedAt": 1798884550319,
+          "id": "1798884550319-nsbqy1"
         }
       ]
     },
@@ -271,5 +277,5 @@
       ]
     }
   },
-  "updatedAt": 1798883667132
+  "updatedAt": 1798884603239
 }
