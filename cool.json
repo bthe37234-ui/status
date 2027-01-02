@@ -206,7 +206,7 @@
     },
     "grimwilds": {
       "label": "Grimwilds",
-      "latest": "v8",
+      "latest": "v9",
       "updates": [
         {
           "version": "v1",
@@ -255,9 +255,15 @@
           "text": "[COMBAT]\n+ fixed wave executor showing no target & not attacking during fights ( wave specific fix )\n+ fixed auto battle freezing mid fight on bosses like ice king ( recovers from stuck turns & uses free skills if boss debuffs block mana skills )\n\n[RUNS & GATHERING]\n+ fixed prefer fights path voting always picking slot 1 instead of actual fight cards & added prefer boss mode in run & paths ➔ path priority mode\n+ fixed auto gather in caves teleporting to broken rope hooks, ladders, blocked carts, or burrows ( filters unusable cave prompts out before moving & skips stuck nodes for the rest of the cave )",
           "postedAt": 1798881368751,
           "id": "1798881368751-08yllt"
+        },
+        {
+          "version": "v9",
+          "text": "[COMBAT]\n+ added custom combat routines in combat ➔ auto battle ( set your own skill order like riposte, guard, mistflicker, strike in cycle or priority mode & automatically chains free skills that do not end your turn )\n+ fixed wave executor showing no target & not attacking during fights ( wave specific fix )\n+ fixed auto battle freezing mid fight on bosses like ice king ( recovers from stuck turns & uses free skills if boss debuffs block mana skills )\n\n[RUNS & GATHERING]\n+ added auto goblin charge gauntlet runner in auto gather farm ( follows the trail waypoints to the fort & dodges incoming arrows and traps instead of walking off the road )\n+ fixed prefer fights path voting always picking slot 1 instead of actual fight cards & added prefer boss mode in run & paths ➔ path priority mode\n+ fixed auto gather in caves teleporting to broken rope hooks, ladders, blocked carts, or burrows ( filters unusable cave prompts out before moving & skips stuck nodes for the rest of the cave )",
+          "postedAt": 1798882101361,
+          "id": "1798882101361-5qsx1w"
         }
       ]
     }
   },
-  "updatedAt": 1798881423148
+  "updatedAt": 1798882101640
 }
