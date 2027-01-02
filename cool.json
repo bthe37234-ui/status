@@ -176,7 +176,7 @@
     },
     "misc": {
       "label": "Misc",
-      "latest": "v4",
+      "latest": "v5",
       "updates": [
         {
           "version": "v1",
@@ -201,6 +201,12 @@
           "text": "+fixed ac kicks from bloxstrike",
           "postedAt": 1798418902046,
           "id": "1798418902046-soa4ua"
+        },
+        {
+          "version": "v5",
+          "text": "improved ui",
+          "postedAt": 1798883666861,
+          "id": "1798883666860-n71o4d"
         }
       ]
     },
@@ -265,5 +271,5 @@
       ]
     }
   },
-  "updatedAt": 1798882101640
+  "updatedAt": 1798883667132
 }
