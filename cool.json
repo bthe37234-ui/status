@@ -206,7 +206,7 @@
     },
     "grimwilds": {
       "label": "Grimwilds",
-      "latest": "v7",
+      "latest": "v8",
       "updates": [
         {
           "version": "v1",
@@ -249,9 +249,15 @@
           "text": "[COMBAT]\n+ fixed auto battle saying no target & locking your manual skill bar after executing mid fight\n+ fixed auto battle getting stuck on bosses that add extra skills to your bar like oriel ( now reads your live skill bar & switches to focus automatically if guard is on cooldown )\n+ upgraded auto battle move picker so it accounts for multi hit, spin, aoe, cleave, stealth crit, execute & boss bonus damage instead of picking weak basic attacks over strong class skills\n+ added boss first target priority in combat ➔ auto battle ( now default, focuses bosses like ironsnout instead of killing summoned mites forever while still finishing low hp mobs first in normal fights )\n+ added auto use healing potions in combat ➔ survival & qte ( automatically drinks healing draught, honeycomb, witchroot draught, or elk horn below 45% hp )\n\n[RUNS & REWARDS]\n+ upgraded auto pick boon so it picks the highest rarity boon ( relic > legendary > rare > common ) & favors boons for your class instead of always picking the first slot",
           "postedAt": 1798811835025,
           "id": "1798811835025-lru5ri"
+        },
+        {
+          "version": "v8",
+          "text": "[COMBAT]\n+ fixed wave executor showing no target & not attacking during fights ( wave specific fix )\n+ fixed auto battle freezing mid fight on bosses like ice king ( recovers from stuck turns & uses free skills if boss debuffs block mana skills )\n\n[RUNS & GATHERING]\n+ fixed prefer fights path voting always picking slot 1 instead of actual fight cards & added prefer boss mode in run & paths ➔ path priority mode\n+ fixed auto gather in caves teleporting to broken rope hooks, ladders, blocked carts, or burrows ( filters unusable cave prompts out before moving & skips stuck nodes for the rest of the cave )",
+          "postedAt": 1798881368751,
+          "id": "1798881368751-08yllt"
         }
       ]
     }
   },
-  "updatedAt": 1798814102204
+  "updatedAt": 1798881423148
 }
